@@ -53,7 +53,7 @@ All inputs come from GameStop’s Q3 10-Q (Oct 31, 2026) unless noted.
 | Operating income, trailing 12 months (Q4 FY25 $135.2M + 9M FY26 $467.2M) | $602.4M | — |
 | Shares outstanding (Dec 3, 2026) | 504.9M | — |
 
-GME per share = net cash + eBay stake + (operating income × multiple) ÷ shares. Above \~$29–30 the convertibles are in the money (2030 notes convert at $29.85; 2032 notes at roughly $28.9), so the model swaps the $2.8B of debt for \~95.7M new shares.
+GME per share = net cash + eBay stake + (operating income × multiple) ÷ shares. Above \~$29–30 the convertibles are in the money (2030 notes convert at $29.85; 2032 notes at $28.91), so the model swaps the $2.8B of debt for \~95.7M new shares.
 
 | Multiple on core operating income | Implied GME value |
 | --- | --- |
@@ -83,22 +83,22 @@ GameStop can sell up to 600M new shares through Jefferies — more than the 504.
 | 200M | $29.60 | $30.73 | $32.15 |
 | 600M | $26.48 | $28.66 | $31.37 |
 
-No shares had been sold under the program as of Oct 31. Watch the 8-Ks and the FY2026 10-K (around late March) for how much was sold and at what price.
+The program was only filed on Dec 10, and I found no disclosure yet of how many shares have been sold. Watch the 8-Ks and the FY2026 10-K (around late March) for how much was sold and at what price.
 
 ## Merger pro forma: what a GME share is worth if the deal closes
 
-Assumptions: $125/share for the \~395.6M eBay shares GameStop doesn’t own; GameStop keeps $1B of cash; any shortfall is borrowed; eBay’s existing debt ($6.7B) and GME’s convertibles stay; combined operating income = eBay $2,519M + GME $602M + savings. Value per share = (operating income × multiple − net debt) ÷ shares.
+Assumptions: $125/share for the \~395.6M eBay shares GameStop doesn’t own; GameStop keeps $1B of cash; any shortfall is borrowed; eBay’s existing debt ($6.7B) stays; GME’s convertibles count as debt, or as shares once the value passes their conversion price; combined operating income = eBay $2,519M + GME $602M + savings. Value per share = (operating income × multiple − net debt) ÷ shares.
 
 | GME price when stock is issued | ATM used | Cost savings | 15x | 18.8x (eBay today) | GME holders own | Net debt |
 | --- | --- | --- | --- | --- | --- | --- |
 | $21 | none | $0 | $11.25 | $18.30 | 30% | $27.9B |
-| $21 | none | $2B | $29.08 | $40.65 | 30% | $27.9B |
+| $21 | none | $2B | $29.07 | $40.04 | 30% | $27.9B |
 | $21 | 600M sh | $0 | $13.70 | $18.90 | 22% | $15.6B |
-| $21 | 600M sh | $2B | $26.85 | $35.37 | 22% | $15.6B |
+| $21 | 600M sh | $2B | $26.85 | $35.13 | 22% | $15.6B |
 | $28 | none | $0 | $13.63 | $22.18 | 36% | $27.9B |
-| $28 | none | $2B | $35.25 | $49.27 | 36% | $27.9B |
+| $28 | none | $2B | $34.86 | $47.98 | 36% | $27.9B |
 | $28 | 600M sh | $0 | $17.80 | $23.77 | 25% | $11.4B |
-| $28 | 600M sh | $2B | $32.89 | $42.68 | 25% | $11.4B |
+| $28 | 600M sh | $2B | $32.72 | $42.06 | 25% | $11.4B |
 
 How to read it:
 
@@ -118,7 +118,7 @@ How to read it:
 | Share repurchases | 1,401 | 3,149 | 2,500 | 1,473 |
 | Diluted shares (M) | 533 | 501 | 468 | 455 |
 
-eBay is still growing at a double-digit rate, but it is slowing: revenue rose 19% in Q1 2026, 15% in Q2 and 14% in Q3, and Q3 includes two months of Depop (acquired July 30). It has been retiring about 6–7% of its shares a year. That standalone story is the board’s main argument for saying no — and the reason the $125 offer, a 46% premium in February, looks smaller against eBay’s current earnings.
+eBay is still growing at a double-digit rate, but it is slowing: revenue rose 19% in Q1 2026, 15% in Q2 and 14% in Q3, and Q3 includes two months of Depop (acquired July 30). Its average diluted share count fell 6–7% a year in 2024 and 2025, and about 3% in the first nine months of 2026. Those standalone prospects are the first reason the board listed for saying no — and the reason the $125 offer, a 46% premium in February, looks smaller against eBay’s current earnings.
 
 Rough market odds: unaffected price $85.62 (= $125 ÷ 1.46). (95.34 − 85.62) ÷ (125 − 85.62) ≈ **25%**. Part of eBay’s rise since February is its own growth, so the real deal odds the market implies are probably lower.
 
@@ -128,16 +128,16 @@ GameStop’s stake cost $4,386M ($101.09/share). At $95.34 it is worth $4,137M, 
 
 1. **eBay engages** — even on a partnership (authentication, trade-in, live commerce through GameStop’s \~1,600 US stores). That would support a higher multiple on GME’s core business without the leverage.
 2. **ATM pace and price.** Slow selling at higher prices helps; fast selling near $21 hurts.
-3. **A revised bid** with committed financing instead of a highly-confident letter, or a direct appeal to eBay shareholders.
+3. **A revised bid** with committed financing instead of a highly-confident letter, or a proxy fight. eBay shareholders can nominate directors from Feb 17 to Mar 19, 2027, according to IBTimes.
 4. **GME Q4 FY2026 results** (\~late March): if collectibles keep growing and margins hold, the 17–19x case gets easier to defend.
 5. **Convertible put dates:** holders can make GameStop repurchase the 2030 notes on Apr 3, 2028 and the 2032 notes on Dec 15, 2028.
 
 ## Method and caveats
 
 - The model is `deal_model.py` (standalone sum of the parts, ATM dilution, pro forma scenarios). It reproduces the calculated tables here, and its comments give the source of each input.
-- The 2030 note conversion price ($29.85) is from the pricing release. The 2032 price (\~$28.91) is approximate and unconfirmed; it changes the share count only modestly.
+- The note conversion prices ($29.85 for 2030, $28.91 for 2032) are the initial prices from GameStop’s 2025 pricing releases.
 - eBay’s cash is counted at $1,166M of cash only. Its short-term investments and equity stakes are left out (conservative for the merger case).
-- Taxes are ignored. GameStop has large tax-loss carryforwards, but a combined company would pay tax on eBay’s earnings, which would lower the merger-case values.
+- Taxes are not modeled separately; the multiples are applied to pre-tax operating income.
 - Operating income is GAAP and not adjusted. Multiples are applied to operating income, not EBITDA.
 - Leverage figures use operating income plus approximate depreciation and amortization.
 

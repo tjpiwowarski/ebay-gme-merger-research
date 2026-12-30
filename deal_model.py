@@ -8,7 +8,7 @@ GME_SH = 504.885                    # GME 10-Q cover, Dec 3, 2026
 GME_CASH = 5139.9 + 51.9            # GME 10-Q, Oct 31, 2026: cash + marketable securities
 CONV_2030, CONV_2032 = 1100, 1700   # GME 10-Q note 5: principal left after Sept 2026 exchange
 CONV_PX_2030 = 29.85                # 2030 notes pricing release
-CONV_PX_2032 = 28.91                # APPROXIMATE, not confirmed against a filing
+CONV_PX_2032 = 28.91                # 2032 notes pricing release (June 12, 2025)
 GME_EBIT = 135.2 + 467.2            # Q4 FY2025 release + nine months FY2026 (10-Q)
 STAKE_SH, STAKE_COST = 43.390383, 4386.3  # GME 10-Q note 10
 EBAY_SH = 439.0                     # GME 10-Q note 10, as of Oct 23, 2026
@@ -23,11 +23,22 @@ CONV_SH = CONV_2030 / CONV_PX_2030 + CONV_2032 / CONV_PX_2032
 STAKE = STAKE_SH * EBAY_PX
 
 
+def per_share(equity_before_notes, shares):
+    """Each note series is debt, or converts to shares if that is worth more to holders."""
+    notes = [(CONV_2032, CONV_PX_2032), (CONV_2030, CONV_PX_2030)]
+    owed = CONV
+    v = (equity_before_notes - owed) / shares
+    for principal, strike in notes:     # lowest strike first
+        if v > strike:
+            owed -= principal
+            shares += principal / strike
+            v = (equity_before_notes - owed) / shares
+    return v
+
+
 def standalone(mult):
-    """GME value per share; notes are debt below ~$29, shares above it."""
-    core = GME_EBIT * mult
-    v = (GME_CASH - CONV + STAKE + core) / GME_SH
-    return v if v <= 29 else (GME_CASH + STAKE + core) / (GME_SH + CONV_SH)
+    """GME value per share, sum of the parts."""
+    return per_share(GME_CASH + STAKE + GME_EBIT * mult, GME_SH)
 
 
 def merger(issue_px, atm_sh, synergies, mult):
@@ -38,7 +49,7 @@ def merger(issue_px, atm_sh, synergies, mult):
     # Deal cash out less cash available; negative would mean cash left over.
     net_debt = (half - available) + EBAY_DEBT - EBAY_CASH + CONV - MIN_CASH
     ebit = EBAY_EBIT + GME_EBIT + synergies
-    return ((ebit * mult - net_debt) / shares, GME_SH / shares, net_debt,
+    return (per_share(ebit * mult - net_debt + CONV, shares), GME_SH / shares, net_debt,
             net_debt / (ebit + EBAY_DA))
 
 
