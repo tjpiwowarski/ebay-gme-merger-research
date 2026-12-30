@@ -1,6 +1,11 @@
 # eBay and GameStop merger research
 
-A source library for independent research. It contains official eBay filing PDFs and a link-only index to GameStop filings. This repository does not make a claim about the terms or outcome of any proposed transaction.
+A source library for independent research. It contains official eBay filing PDFs and a link-only index to GameStop filings. It also holds one dated analysis built on those filings.
+
+## Analysis
+
+- [GameStop–eBay merger analysis](gme-ebay-merger-analysis.md) (December 30, 2026): deal terms, analyst targets, standalone value, share-sale dilution and merger scenarios. Estimates, not investment advice.
+- [deal_model.py](deal_model.py): the model behind it. Run `python3 deal_model.py`; no packages needed.
 
 ## Reports
 
