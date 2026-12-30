@@ -5,6 +5,7 @@ A source library for independent research. It contains official eBay filing PDFs
 ## Analysis
 
 - [GameStop–eBay merger analysis](gme-ebay-merger-analysis.md) (December 30, 2026): deal terms, analyst targets, standalone value, share-sale dilution and merger scenarios. Estimates, not investment advice.
+- [GameStop insider buying](gme-insider-buying.md) (December 30, 2026): every insider purchase found since January 2025, with 2026 sales for context. Data: [gme_insider_transactions.csv](gme_insider_transactions.csv).
 - [deal_model.py](deal_model.py): the model behind it. Run `python3 deal_model.py`; no packages needed.
 
 ## Reports

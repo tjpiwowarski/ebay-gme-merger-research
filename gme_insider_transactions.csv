@@ -1,0 +1,35 @@
+trade_date,insider,role,type,shares,avg_price_usd,value_usd,source
+2025-04-03,Ryan Cohen,CEO and Chairman,Open-market purchase,500000,21.55,10775000,Alpha Vantage insider feed (Form 4 not opened)
+2025-04-03,Larry Cheng,Director,Open-market purchase,5000,21.54,107700,Alpha Vantage insider feed (Form 4 not opened)
+2025-04-10,Alain Attal,Director,Open-market purchase,10000,25.75,257500,Alpha Vantage insider feed (Form 4 not opened)
+2025-06-30,James Grube,Director,Open-market purchase,5575,23.71,132183,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-02,Daniel Moore,Principal financial officer,Sale to cover tax on vested stock,5477,20.4386,111942,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-02,Mark Robinson,General counsel,Sale to cover tax on vested stock,5475,20.4386,111901,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-12,Mark Robinson,General counsel,"Sale, not marked as planned",12200,21.0039,256248,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-20,Ryan Cohen,CEO and Chairman,Open-market purchase,500000,21.1174,10558700,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-20,Alain Attal,Director,Open-market purchase,12000,20.8998,250798,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-21,Ryan Cohen,CEO and Chairman,Open-market purchase,500000,21.601,10800500,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-21,Alain Attal,Director,Open-market purchase,12000,21.6314,259577,Alpha Vantage insider feed (Form 4 not opened)
+2026-01-23,Larry Cheng,Director,Open-market purchase,5000,22.8737,114368,Alpha Vantage insider feed (Form 4 not opened)
+2026-04-01,Daniel Moore,Principal financial officer,Sale to cover tax on vested stock,7210,22.9445,165430,Alpha Vantage insider feed (Form 4 not opened)
+2026-04-01,Mark Robinson,General counsel,Sale to cover tax on vested stock,7209,22.9445,165407,Alpha Vantage insider feed (Form 4 not opened)
+2026-04-13,Mark Robinson,General counsel,Sale under 10b5-1 plan,3912,23.189,90715,Alpha Vantage insider feed (Form 4 not opened)
+2026-07-01,Daniel Moore,Principal financial officer,Sale to cover tax on vested stock,7085,22.38,158562,https://www.sec.gov/Archives/edgar/data/0001326380/000199054726000014/wk-form4_1783383460.xml
+2026-07-01,Mark Robinson,General counsel,Sale to cover tax on vested stock,7083,22.38,158518,https://www.sec.gov/Archives/edgar/data/0001326380/000198100126000021/wk-form4_1783383429.xml
+2026-07-06,Mark Robinson,General counsel,Sale under 10b5-1 plan,3957,22.621,89511,https://www.sec.gov/Archives/edgar/data/0001326380/000198100126000021/wk-form4_1783383429.xml
+2026-09-08,Larry Cheng,Director,Open-market purchase,55000,18.7992,1033956,https://www.sec.gov/Archives/edgar/data/0001326380/000186828826000004/wk-form4_1788905495.xml
+2026-09-09,James Grube,Director,Open-market purchase,10255,19.12,196076,https://www.sec.gov/Archives/edgar/data/0001326380/000184048026000002/wk-form4_1788992258.xml
+2026-09-10,Alain Attal,Director,Open-market purchase,5000,20.0,100000,https://www.sec.gov/Archives/edgar/data/0001326380/000184048526000006/wk-form4_1789078537.xml
+2026-09-10,Ryan Cohen,CEO and Chairman,Open-market purchase,1000000,20.3759,20375900,https://www.sec.gov/Archives/edgar/data/0001326380/000092189526002531/form413177gme_09102026.xml
+2026-09-21,Ryan Cohen,CEO and Chairman,Open-market purchase,1150680,22.9375,26393722,https://www.sec.gov/Archives/edgar/data/0001326380/000092189526002608/form413177gme_09212026.xml
+2026-09-21,Alain Attal,Director,Open-market purchase,17500,22.969,401958,https://www.sec.gov/Archives/edgar/data/0001326380/000184048526000008/wk-form4_1790038915.xml
+2026-09-29,Ryan Cohen,CEO and Chairman,Open-market purchase,446500,23.4753,10481721,https://www.sec.gov/Archives/edgar/data/0001326380/000092189526002670/form413177gme_09292026.xml
+2026-09-29,Ryan Cohen,CEO and Chairman,Open-market purchase,3500,23.4499,82075,https://www.sec.gov/Archives/edgar/data/0001326380/000092189526002670/form413177gme_09292026.xml
+2026-10-01,Nat Turner,Director,Open-market purchase,10462,24.33,254540,https://www.sec.gov/Archives/edgar/data/0001326380/000182229326000002/wk-form4_1790902546.xml
+2026-10-01,Daniel Moore,Principal financial officer,Sale to cover tax on vested stock,7297,24.26,177025,https://www.sec.gov/Archives/edgar/data/0001326380/000199054726000023/wk-form4_1791242243.xml
+2026-10-01,Mark Robinson,General counsel,Sale to cover tax on vested stock,7296,24.26,177001,https://www.sec.gov/Archives/edgar/data/0001326380/000198100126000027/wk-form4_1791242216.xml
+2026-10-02,Ryan Cohen,CEO and Chairman,Open-market purchase,700000,24.4061,17084270,https://www.sec.gov/Archives/edgar/data/0001326380/000092189526002719/form413177018_10022026.xml
+2026-10-05,Mark Robinson,General counsel,Sale under 10b5-1 plan,3882,25.418,98673,https://www.sec.gov/Archives/edgar/data/0001326380/000198100126000027/wk-form4_1791242216.xml
+2026-10-12,Daniel Moore,Principal financial officer,Sale under 10b5-1 plan,15480,27.0,417960,https://www.sec.gov/Archives/edgar/data/0001326380/000199054726000025/wk-form4_1791940906.xml
+2026-10-13,Ryan Cohen,CEO and Chairman,Open-market purchase,67130,26.75,1795728,https://www.sec.gov/Archives/edgar/data/0001326380/000092189526002784/form413177018_10132026.xml
+2026-10-13,Ryan Cohen,CEO and Chairman,Open-market purchase,777000,27.0,20979000,https://www.sec.gov/Archives/edgar/data/0001326380/000092189526002784/form413177018_10132026.xml
