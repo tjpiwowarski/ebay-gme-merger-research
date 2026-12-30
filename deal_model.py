@@ -14,8 +14,9 @@ STAKE_SH, STAKE_COST = 43.390383, 4386.3  # GME 10-Q note 10
 EBAY_SH = 439.0                     # GME 10-Q note 10, as of Oct 23, 2026
 EBAY_EBIT = 1903 + (2277 - 1661)    # eBay 9M 2026 + (FY2025 - 9M 2025)
 EBAY_DA = 310 + (407 - 208)         # same trailing-12-month method, cash flow statement
-EBAY_DEBT, EBAY_CASH = 1599 + 5134, 1166  # eBay 10-Q, Sept 30, 2026 (cash only)
-OFFER, PREMIUM = 125.0, 0.46        # May 3, 2026 proposal
+EBAY_DEBT, EBAY_CASH = 1599 + 5134, 1166  # eBay 10-Q, Sept 30, 2026
+EBAY_INV = 809 + 2171               # same: short-term + long-term investments
+OFFER = 125.0                       # May 3, 2026 proposal
 MIN_CASH, ATM_NET = 1000, 0.98      # assumptions: cash kept; ATM proceeds after ~2% cost
 
 CONV = CONV_2030 + CONV_2032
@@ -47,14 +48,14 @@ def merger(issue_px, atm_sh, synergies, mult):
     available = GME_CASH - MIN_CASH + atm_sh * issue_px * ATM_NET
     shares = GME_SH + atm_sh + half / issue_px
     # Deal cash out less cash available; negative would mean cash left over.
-    net_debt = (half - available) + EBAY_DEBT - EBAY_CASH + CONV - MIN_CASH
+    net_debt = (half - available) + EBAY_DEBT - EBAY_CASH - EBAY_INV + CONV - MIN_CASH
     ebit = EBAY_EBIT + GME_EBIT + synergies
     return (per_share(ebit * mult - net_debt + CONV, shares), GME_SH / shares, net_debt,
             net_debt / (ebit + EBAY_DA))
 
 
 if __name__ == "__main__":
-    ev = EBAY_PX * EBAY_SH + EBAY_DEBT - EBAY_CASH
+    ev = EBAY_PX * EBAY_SH + EBAY_DEBT - EBAY_CASH - EBAY_INV
     ebay_mult = ev / EBAY_EBIT
     core_now = GME_PX * GME_SH - (GME_CASH - CONV) - STAKE
     print(f"Net cash ${(GME_CASH-CONV)/GME_SH:.2f}/sh, eBay stake ${STAKE/GME_SH:.2f}/sh "
@@ -74,14 +75,15 @@ if __name__ == "__main__":
     for n in (200, 600):
         print(f"  {n}M sh", *(f"@${p} ${(GME_SH*33+n*p)/(GME_SH+n):.2f}" for p in (21, 25, 30)))
 
-    unaffected = OFFER / (1 + PREMIUM)
-    print(f"\nUnaffected ${unaffected:.2f}; rough implied odds "
-          f"{(EBAY_PX-unaffected)/(OFFER-unaffected):.0%}")
+    # CEO award: first 10% of 171.5M options needs a $20B market cap (and $2B cumulative EBITDA).
+    print("\nMarket cap with notes converted (first CEO award hurdle: $20,000M)")
+    for t in (32.50, 33.33, 35.00):
+        print(f"  ${t:.2f}  ${t * (GME_SH + CONV_SH):,.0f}M")
 
-    print("\nMerger pro forma\n  issue  ATM  savings    15x   18.8x  GME own  net debt  leverage")
+    print("\nMerger pro forma\n  issue  ATM  savings    15x   17.6x  GME own  net debt  leverage")
     for px in (21, 28):
         for atm in (0, 600):
             for syn in (0, 2000):
                 a, own, nd, lev = merger(px, atm, syn, 15)
-                b = merger(px, atm, syn, 18.8)[0]
+                b = merger(px, atm, syn, 17.6)[0]
                 print(f"  ${px}  {atm:>4}  {syn:>6}  {a:6.2f}  {b:6.2f}  {own:6.0%}  {nd:8,.0f}  {lev:5.1f}x")

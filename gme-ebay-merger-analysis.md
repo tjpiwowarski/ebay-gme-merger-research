@@ -7,11 +7,11 @@ Prices are the Dec 30, 2026 close: GME $20.91, EBAY $95.34. Dollar figures are U
 ## Bottom line
 
 - **There is no deal on the table.** eBay’s board rejected the $125/share proposal on May 12, 2026, calling it neither credible nor attractive. GameStop has kept pushing: it now owns 43.4M eBay shares (9.9%) and on Dec 10 filed a 600M-share at-the-market (ATM) program it says may fund the cash half.
-- **The $32.50–$35 “consensus” is two or three analysts.** Needham is at $35 (raised from $33 on Dec 11), Yorkville/Dan Ives at $32, and Zacks averages three targets to $33.33. Databases that still count older targets show much lower averages (Benzinga: $10.19 across 11 analysts).
-- **The math can support $32.50–$35, but only on a generous multiple.** On a sum-of-the-parts basis, those targets value GameStop’s operating business at about 17–19x trailing operating income — roughly what the market pays for eBay itself (18.8x). Today’s $20.91 prices that same business at about 6.7x.
-- **The merger is not what gets you there.** In the pro forma model, a GME share is worth roughly $11–$24 without cost cuts. Reaching $32–$35 needs most of Cohen’s promised $2B in savings *and* a mid-to-high-teens multiple on a heavily indebted company.
+- **The $32.50–$35 “consensus” is three analysts.** Needham is at $35 (raised from $33 on Dec 11), StoneX/Mike Hickey at $33 and Yorkville/Dan Ives at $32. Those three average the $33.33 that Zacks shows. Databases that still count older targets show much lower averages (Benzinga: $10.19 across 11 analysts).
+- **The math can support $32.50–$35, but only on a generous multiple.** On a sum-of-the-parts basis, those targets value GameStop’s operating business at about 17–19x trailing operating income — about as much as, or more than, the market pays for eBay itself (17.6x). Today’s $20.91 prices that same business at about 6.7x.
+- **The merger is not what gets you there.** In the pro forma model, a GME share is worth roughly $13–$23 without cost cuts. Reaching $32–$35 needs most of Cohen’s promised $2B in savings *and* a mid-to-high-teens multiple on a heavily indebted company.
 - **The ATM is the swing factor.** Selling all 600M shares at \~$21 would cut a $33 fair value to about $26.50 per share before any deal happens.
-- **The market gives the deal low odds.** EBAY at $95.34 sits about a quarter of the way from its unaffected price ($85.62) to the $125 offer — and eBay’s own growth since February explains part of that gap.
+- **eBay’s price does not suggest investors expect the deal.** EBAY closed at $95.34, about 24% below the $125 offer and down from $125.15 on Nov 4.
 
 ## Deal terms as proposed (May 3, 2026)
 
@@ -33,12 +33,13 @@ What the full buyout would cost today: GameStop already owns 43.4M of eBay’s \
 | --- | --- | --- |
 | Needham (Stefanos Crist) | $35 | Buy; raised from $33 on Dec 11, the day after the ATM filing; cites collectibles growth and margins |
 | Yorkville (Dan Ives) | $32 | Thinks the share sale could bring eBay’s board to the table |
+| StoneX (Mike Hickey) | $33 | Buy; started coverage Nov 2; cites collectibles and GTA VI |
 | Zacks average | $33.33 | Three analysts, range $32–$35 |
 | Benzinga average | $10.19 | 11 analysts, includes old targets; range $0.75–$35 |
 | Argus | $20 | Hold; cut in December |
 | 24/7 Wall St. model | $28.63 | Not a broker target |
 
-Takeaway: the range is real but thin. It reflects the few analysts who updated after Q3, and they are bullish ones.
+Takeaway: the range is real but thin. It rests on three analysts, all with Buy ratings, and none has a published valuation method that I could find.
 
 ## The math behind $32.50–$35 (standalone sum of the parts)
 
@@ -85,26 +86,32 @@ GameStop can sell up to 600M new shares through Jefferies — more than the 504.
 
 The program was only filed on Dec 10, and I found no disclosure yet of how many shares have been sold. Watch the 8-Ks and the FY2026 10-K (around late March) for how much was sold and at what price.
 
+## The CEO award
+
+Ryan Cohen holds a conditional award of options on 171.5M shares (34% of today’s count) at $20.66. It was pulled from the July 2026 vote, but a Dec 14 amendment gives stockholders up to 36 months from the January 2026 grant to approve it.
+
+It adds little dilution at the analyst targets. The first 10% vests only at a $20B market value plus $2B of cumulative EBITDA, and the final slice needs $100B and $10B. With the notes converted, GameStop would be worth about $19.5B at $32.50 and $21.0B at $35. The award matters more if the ATM or a merger inflates the share count, because market value then rises without the share price rising. The model does not include it.
+
 ## Merger pro forma: what a GME share is worth if the deal closes
 
-Assumptions: $125/share for the \~395.6M eBay shares GameStop doesn’t own; GameStop keeps $1B of cash; any shortfall is borrowed; eBay’s existing debt ($6.7B) stays; GME’s convertibles count as debt, or as shares once the value passes their conversion price; combined operating income = eBay $2,519M + GME $602M + savings. Value per share = (operating income × multiple − net debt) ÷ shares.
+Assumptions: $125/share for the \~395.6M eBay shares GameStop doesn’t own; GameStop keeps $1B of cash; any shortfall is borrowed; eBay’s existing debt ($6.7B) stays, less its $1.2B of cash and $3.0B of investments; GME’s convertibles count as debt, or as shares once the value passes their conversion price; combined operating income = eBay $2,519M + GME $602M + savings. Value per share = (operating income × multiple − net debt) ÷ shares.
 
-| GME price when stock is issued | ATM used | Cost savings | 15x | 18.8x (eBay today) | GME holders own | Net debt |
+| GME price when stock is issued | ATM used | Cost savings | 15x | 17.6x (eBay today) | GME holders own | Net debt |
 | --- | --- | --- | --- | --- | --- | --- |
-| $21 | none | $0 | $11.25 | $18.30 | 30% | $27.9B |
-| $21 | none | $2B | $29.07 | $40.04 | 30% | $27.9B |
-| $21 | 600M sh | $0 | $13.70 | $18.90 | 22% | $15.6B |
-| $21 | 600M sh | $2B | $26.85 | $35.13 | 22% | $15.6B |
-| $28 | none | $0 | $13.63 | $22.18 | 36% | $27.9B |
-| $28 | none | $2B | $34.86 | $47.98 | 36% | $27.9B |
-| $28 | 600M sh | $0 | $17.80 | $23.77 | 25% | $11.4B |
-| $28 | 600M sh | $2B | $32.72 | $42.06 | 25% | $11.4B |
+| $21 | none | $0 | $13.02 | $17.84 | 30% | $24.9B |
+| $21 | none | $2B | $30.77 | $38.26 | 30% | $24.9B |
+| $21 | 600M sh | $0 | $15.01 | $18.56 | 22% | $12.6B |
+| $21 | 600M sh | $2B | $28.15 | $33.80 | 22% | $12.6B |
+| $28 | none | $0 | $15.78 | $21.63 | 36% | $24.9B |
+| $28 | none | $2B | $36.87 | $45.85 | 36% | $24.9B |
+| $28 | 600M sh | $0 | $19.30 | $23.38 | 25% | $8.5B |
+| $28 | 600M sh | $2B | $34.15 | $40.55 | 25% | $8.5B |
 
 How to read it:
 
 - **The savings matter most.** Each $1B of savings that actually shows up adds roughly $7–$11 per GME share at 15x. Without them, value per share tops out around today’s price.
 - **The price GME issues stock at matters next.** At $21, the stock half alone means \~1.18B new shares, so today’s holders end up with about 30% of the combined company.
-- **The debt-funded version is hard to finance.** With no ATM, net debt is \~$28B — nearly 8x combined cash earnings before savings. That leverage is what eBay’s board flagged, and it is why the high-multiple rows are optimistic.
+- **The debt-funded version is hard to finance.** With no ATM, net debt is \~$25B — nearly 7x combined cash earnings before savings. That leverage is what eBay’s board flagged, and it is why the high-multiple rows are optimistic.
 - **The ATM trades debt for dilution.** It cuts debt sharply but drops GME holders to \~22–25% ownership.
 
 ## eBay side (from the 10-Ks and 10-Qs in the repo)
@@ -120,7 +127,7 @@ How to read it:
 
 eBay is still growing at a double-digit rate, but it is slowing: revenue rose 19% in Q1 2026, 15% in Q2 and 14% in Q3, and Q3 includes two months of Depop (acquired July 30). Its average diluted share count fell 6–7% a year in 2024 and 2025, and about 3% in the first nine months of 2026. Those standalone prospects are the first reason the board listed for saying no — and the reason the $125 offer, a 46% premium in February, looks smaller against eBay’s current earnings.
 
-Rough market odds: unaffected price $85.62 (= $125 ÷ 1.46). (95.34 − 85.62) ÷ (125 − 85.62) ≈ **25%**. Part of eBay’s rise since February is its own growth, so the real deal odds the market implies are probably lower.
+This analysis gives no percentage odds for the deal. eBay’s share price is not a clean signal: it closed at $125.15 on Nov 4 with no deal in place, so its own results and the wider market clearly move it too.
 
 GameStop’s stake cost $4,386M ($101.09/share). At $95.34 it is worth $4,137M, about $250M under water. Erste, in downgrading eBay, raised the risk that GameStop eventually has to sell the stake to raise cash.
 
@@ -136,10 +143,11 @@ GameStop’s stake cost $4,386M ($101.09/share). At $95.34 it is worth $4,137M, 
 
 - The model is `deal_model.py` (standalone sum of the parts, ATM dilution, pro forma scenarios). It reproduces the calculated tables here, and its comments give the source of each input.
 - The note conversion prices ($29.85 for 2030, $28.91 for 2032) are the initial prices from GameStop’s 2025 pricing releases.
-- eBay’s cash is counted at $1,166M of cash only. Its short-term investments and equity stakes are left out (conservative for the merger case).
+- eBay’s net debt counts $1,166M of cash, $809M of short-term investments and $2,171M of long-term investments, all at balance-sheet value.
 - Taxes are not modeled separately; the multiples are applied to pre-tax operating income.
 - Operating income is GAAP and not adjusted. Multiples are applied to operating income, not EBITDA.
 - Leverage figures use operating income plus approximate depreciation and amortization.
+- Deal fees and financing costs are left out, which makes the merger values slightly generous. Interest is not deducted separately because the new debt already is, but it would weigh on cash flow.
 
 ## Sources
 
@@ -153,3 +161,7 @@ GameStop’s stake cost $4,386M ($101.09/share). At $95.34 it is worth $4,137M, 
 - 2030 notes pricing: https://investor.gamestop.com/news-releases/news-details/2025/GameStop-Announces-Pricing-of-Private-Offering-of-1-3-Billion-of-Convertible-Senior-Notes/default.aspx
 - Analyst targets: Zacks (https://www.zacks.com/stock/research/GME/price-target-stock-forecast), Benzinga (https://www.benzinga.com/trading-ideas/movers/26/12/64415201/gamestop-stock-is-trending-whats-going-on), IBTimes (https://www.ibtimes.com.au/gamestop-stock-ebay-bid-dilution-risk-1882250)
 - Stake underwater: https://247wallst.com/investing/2026/12/24/gamestops-4-4-billion-ebay-bet-is-underwater-as-ebay-stock-hits-an-8-month-low/
+- CEO award terms: https://www.sec.gov/Archives/edgar/data/1326380/000132638026000004/pressrelease-rclti.htm
+- CEO award amendment (Dec 14): https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000086/gme-20261214.htm
+- StoneX target: https://www.tradingview.com/news/gurufocus:e273381d8094b:0-stonex-makes-major-call-on-gamestop-stock/
+- Insider buying: gme-insider-buying.md in the repo
